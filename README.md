@@ -44,6 +44,7 @@
 ---
 
 ## 一、办公自动化 📊
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 ### 📧 邮件管理
 | 技能名称 | 官方链接 | 核心功能 |
